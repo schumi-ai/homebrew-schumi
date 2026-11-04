@@ -1,6 +1,6 @@
 cask "schumi-ai" do
-  version "0.40.0"
-  sha256 "c933d7f75a29949aa1c12ff59c71eae7d9ea8209837c2fe190e3595dfbe84c8b"
+  version "0.41.0"
+  sha256 "1acd76507d3708051aa35d322c29f1fd5d9175747f9c0e145cc1087ab710d30f"
 
   url "https://schumi.pro/downloads/Schumi.ai_#{version}_universal.dmg"
   name "Schumi.ai"
